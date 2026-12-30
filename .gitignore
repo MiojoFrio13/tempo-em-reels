@@ -1,0 +1,13 @@
+# Perfis de navegador e arquivos de teste
+profile*/
+online/
+site/
+check*
+*.png
+err.txt
+*.zip
+edge.ps1
+test.ps1
+preview.cjs
+shot.cjs
+Tempo-em-Reels-Atualizado.html
